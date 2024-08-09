@@ -16,4 +16,4 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/full_foster_tab.mk \
-    $(LOCAL_DIR)/lineage_foster_tab.mk
+    $(LOCAL_DIR)/lmodroid_foster_tab.mk
